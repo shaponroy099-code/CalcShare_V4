@@ -1,0 +1,6 @@
+{
+  "name": "CALCULATOR — Local WiFi Screen Share Pro",
+  "description": "Production Kotlin + Jetpack Compose Android calculator and PIN-protected local WiFi/Hotspot screen sharing application by SHAPON (com.shapon.calculator).",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
